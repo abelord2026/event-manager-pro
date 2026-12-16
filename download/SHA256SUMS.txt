@@ -1,3 +1,4 @@
-2c4775fdcfe204ffa76a38255a35c1f39827d9fec6e2c15c017328f93da2925e  ESM-Build9-Alert1-Free-win-x64.zip
-21d4ed9e877025bb8f060e0700288922d43db18e723b3d707fc4aa26fe2bdf11  EventSystemManager-Setup-0.5.0-RC12-b9-alert1-win-x64.exe
-8c987dc9c9fb899ec3912ae64509670a2d83674a1dbaa821c53249085169d159  Build-9-Alert1-Installation.pdf
+00a406301bfd904a19d5749c1e955dec1dfdd8d65f68b1e11225c5b5a5db1584  EventSystemManager-Setup-0.5.0-RC12-b9-ui4-win-x64.exe
+821db5d9a6f05e55262d7b2fd6ccdc5e8415dbb9bff261508d985dca8a895fdc  ESM-Build9-UI4-Free-win-x64.zip
+f4cc9e344607ef01852647433ae4bd50581fa430b76e4ea6823a477593081fbf  Build-9-UI4-Guide.pdf
+ca4cfe2440a5bfefe37297cb39d20ab27d32e339a2319de5fb943d7567d30b5d  Release-Notes-UI4.txt

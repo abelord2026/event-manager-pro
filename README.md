@@ -1,8 +1,11 @@
-# event-manager-pro
-Event Manager Pro — public showcase and interactive demo by Abelord Tech Services
+# Event System Manager · Build 9 UI Revision 4
 
-## Free Build 9 Alert Revision 1 download page
+[Free Windows 11 x64 installer, release notes and installation guide](https://abelord2026.github.io/event-manager-pro/download/)
 
-Serve the site root on localhost or HTTPS and visit `/download/`. The page starts in pending mode. No installer is included in this website branch. File checks run locally with Web Crypto. See the PowerShell instructions if JavaScript or Web Crypto is unavailable.
+The unsigned installer retains the 0.5.0 RC12 label and has file version 0.5.0.28. Verify it before installing. Back up the workspace before the schema 10 upgrade. Do not downgrade a migrated database.
 
-After approval for public distribution, verify the exact ZIP against the independently recorded developer checksum. Place `ESM-Build9-Alert1-Free-win-x64.zip` in `download/` and set `released` to true in download/download.js in the same deployment. Adding the ZIP to any public branch makes it public immediately. Never include the private source repository or credentials. From a signed-out browser confirm that the ZIP, extracted EXE and guide match download/SHA256SUMS.txt. Keep the pending mode until distribution is authorized.
+Installer SHA-256
+
+`00a406301bfd904a19d5749c1e955dec1dfdd8d65f68b1e11225c5b5a5db1584`
+
+This repository hosts the public website and release files. The browser verifier runs locally. See [release notes](download/Release-Notes-UI4.txt) and [all checksums](download/SHA256SUMS.txt).

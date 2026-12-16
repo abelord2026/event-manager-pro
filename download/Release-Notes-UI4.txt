@@ -1,0 +1,32 @@
+﻿Event System Manager  /  Build 9 UI Revision 4
+
+Windows 11 x64   •   Free   •   Unsigned   •   File version 0.5.0.28
+
+The tested installer retains its 0.5.0 RC12 label. No subscription or activation is required. Bookings and records work offline. Sending email requires an SMTP account and internet access. Review recipients and attachments before sending.
+
+https://abelord2026.github.io/event-manager-pro/download/
+
+EventSystemManager-Setup-0.5.0-RC12-b9-ui4-win-x64.exe
+
+Installer SHA-256
+00a406301bfd904a19d5749c1e955dec1dfdd8d65f68b1e11225c5b5a5db1584
+
+Get-FileHash './EventSystemManager-Setup-0.5.0-RC12-b9-ui4-win-x64.exe' -Algorithm SHA256 | Format-List Hash
+
+What changed
+Seven print layouts and eight email templates use the app colours. The customer form groups billing details, and new documents keep a copy of billing information when issued. Maximized windows respect the Windows taskbar.
+
+1   Verify the unsigned installer
+If you chose the ZIP, verify it on the download page, then use Extract All. Check the EXE with the same page or run the PowerShell command below from the folder containing the EXE. Compare all 64 characters. Stop if the hash differs.
+
+2   Protect your existing workspace
+Upgrading from Build 8 or an earlier Build 9? In Settings → Backup & restore, create and verify a backup. Keep a copy on a separate drive, then close the app. Keep your existing installation and data folder.
+
+3   Install under your usual Windows account
+Open the verified EXE and follow Setup. Keep the existing folder when upgrading. The runtime is included. Windows may show “Unknown publisher”. The hash checks file integrity only. Keep security protections enabled and stop if Windows blocks Setup.
+
+4   Check the first launch
+New users should create a local owner password of at least 12 characters and store the recovery code separately. Check currency and tax settings. Existing users should allow the backup and database upgrade to finish.
+
+5   Confirm your records
+Open Settings → General and confirm Build 9, UI revision 4 and SQLite schema 10. Run Workspace health and compare records, attachments and balances. If anything differs, stop entering data and retain both copies. Never open schema 10 with an older app. Rolling back requires a pre-upgrade backup and loses later changes.
