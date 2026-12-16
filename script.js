@@ -3,6 +3,7 @@ const repo='https://github.com/abelord2026/event-manager-pro';
 document.querySelectorAll('.repo').forEach(a=>a.href=repo);
 function theme(dark){
  document.documentElement.classList.toggle('dark',dark);
+ document.querySelectorAll('.capture').forEach(img=>img.src='screens/'+(dark?'dark':'light')+'-'+img.dataset.file);
  $('#theme').textContent=dark?'☀':'☾';
  $('#theme').setAttribute('aria-pressed',dark);
 }
@@ -51,21 +52,27 @@ function shot(n){
  <div class="graphs"><div><strong>Registration trends</strong><div class="plot">${[30,48,38,60,45,72,56,85,64,77,70,97].map(h=>'<i style="height:'+h+'%"></i>').join('')}</div><div class="axis">Jan<span>Feb</span>Mar<span>Apr</span>May<span>Jun</span></div></div><div><strong>Event mix</strong><div class="ring"><strong>24</strong></div><div class="axis">Corporate · Private · Other</div></div></div>`:''}
  <div class="table"><strong>${n?['','All events','Guest list','Locations','Shifts','Partners','Summary','Preferences'][n]:'Upcoming events'}</strong>${rows[n].map(([a,b,c])=>'<div class="line"><span>'+a+'</span><span>'+b+'</span><em>'+c+'</em></div>').join('')}</div></div></div></div>`
 }
-$('#heroShot').innerHTML=shot(0);
+const categories=['Dashboard','Events & bookings','Calendar','Customers','Staff & vendors','Invoices & payments','Reports','Settings'];
+const screens=['Dashboard','Events-Bookings','Calendar','Customers','Staff-Vendors','Invoices-Payments','Reports','Settings'];
+function capture(i,lazy=false){
+ const file=screens[i]+'.png';
+ return '<img class="capture" data-file="'+file+'" src="screens/'+(document.documentElement.classList.contains('dark')?'dark':'light')+'-'+file+'" alt="Event System Manager RC12 Build 8 — '+categories[i]+'" '+(lazy?'loading="lazy"':'')+'>'
+}
+$('#heroShot').innerHTML=capture(0)+'<p class="legend">Event System Manager · Windows RC12 Build 8 · Sample data</p>';
 function tabs(id,labels,render){
  const box=$(id+' .tabs');
  box.innerHTML=labels.map(l=>'<button>'+l+'</button>').join('');
  function pick(i){[...box.children].forEach((el,j)=>el.setAttribute('aria-pressed',i===j));render(i)}
  ;[...box.children].forEach((el,i)=>el.onclick=()=>pick(i));pick(0)
 }
-tabs('#showcase',views.slice(0,8),i=>$('#stage').innerHTML=shot(i));
-const categories=['Dashboard','Events','Attendees','Vendors','Reports','Mobile View','Settings'],ids=[0,1,2,5,6,8,7];
+tabs('#showcase',categories,i=>$('#stage').innerHTML=capture(i));
+const ids=screens.map((_,i)=>i);
 tabs('#gallery',['All',...categories],i=>{
- $('#gallery .grid').innerHTML=ids.map((v,j)=>i&&i!==j+1?'':`<button class="tile" data-view="${v}"><div aria-hidden="true">${shot(v)}</div><strong>${categories[j]}　↗</strong></button>`).join('')
+ $('#gallery .grid').innerHTML=ids.map((v,j)=>i&&i!==j+1?'':`<button class="tile" data-view="${v}"><div aria-hidden="true">${capture(v,true)}</div><strong>${categories[j]}　↗</strong></button>`).join('')
 });
-$('#gallery').onclick=e=>{const t=e.target.closest('[data-view]');if(t)show(views[t.dataset.view],shot(+t.dataset.view))};
+$('#gallery').onclick=e=>{const t=e.target.closest('[data-view]');if(t)show(categories[t.dataset.view],capture(+t.dataset.view))};
 document.querySelectorAll('.demo').forEach(button=>button.onclick=()=>{
- menu(false);show('Interactive demo','<label>View　<select>'+views.map(v=>'<option>'+v+'</option>').join('')+'</select></label><div id="screen"></div><div id="check"></div>');
+ menu(false);show('Pro concept demo · Simulated data','<label>View　<select>'+views.map(v=>'<option>'+v+'</option>').join('')+'</select></label><div id="screen"></div><div id="check"></div>');
  const select=$('#content select');
  function render(){
  const n=select.selectedIndex;$('#screen').innerHTML=shot(n);
