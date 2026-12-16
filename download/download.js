@@ -1,13 +1,13 @@
 // Enable only after approval and deployment of the exact ZIP alongside this page.
 const released = false;
-const zipName = 'ESM-Build9-Free-win-x64.zip';
+const zipName = 'ESM-Build9-Alert1-Free-win-x64.zip';
 const panel = document.querySelector('#availability');
 if (released) {
   const link = document.createElement('a');
   link.href = zipName;
   link.download = zipName;
   link.className = 'button';
-  link.textContent = '↓  Download free ZIP · 49.4 MB';
+  link.textContent = '↓  Download free ZIP · 49.5 MB';
   panel.replaceChildren(link);
 }
 
@@ -25,7 +25,7 @@ fileInput.addEventListener('change', async () => {
   if (!file) return show('');
   const type = file.name.split('.').pop().toLowerCase();
   if (!['zip', 'exe'].includes(type) || !file.name.includes('.')) {
-    return show('Choose the Build 9 ZIP or Windows EXE.', 'error');
+    return show('Choose the Build 9 Alert Revision 1 ZIP or Windows EXE.', 'error');
   }
   if (!window.crypto?.subtle) return show('Use the PowerShell instructions below to verify this file.', 'error');
   if (file.size > 55_000_000) return show('Size mismatch. Do not open this file.', 'error');
