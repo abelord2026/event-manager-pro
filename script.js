@@ -30,7 +30,7 @@ cards('stack',[['<>','Frontend','HTML5 · CSS3 · JavaScript'],['⚙','Backend',
 cards('roadmap',[['1.0','Core Event Management'],['1.1','QR Check-In'],['1.2','Ticketing System'],['1.3','Mobile Application'],['2.0','AI Event Analytics']]);
 cards('quotes',[['“','Conference organizer','“We could see which sessions were filling up before assigning rooms.”'],['“','Wedding planner','“I had the venue details and vendor contacts open during the walkthrough.”'],['“','Volunteer lead','“The shift list made our morning handover easier.”']]);
 const docs=[
-['Getting Started','Choose Live Demo and switch views with the dropdown. All names and figures are examples. Changes to the demo guest list last until you reload the page.'],
+['Getting Started','Choose Concept Demo and switch views with the dropdown. All names and figures are examples. Changes to the demo guest list last until you reload the page.'],
 ['Installation Guide','For Windows x64, back up your current workspace first. Sign in to GitHub with an authorized account, open the RC12 Build 8 release, and verify the installer against SHA256.txt. The test installer is unsigned. Run setup, create a local owner password of at least 12 characters, and store the recovery code separately.'],
 ['User Guide','In the Windows app, add a customer under Clients, then choose Events & bookings → New event. Enter the venue and dates, select a service, and review the calendar before confirming.'],
 ['Administrator Guide','The Windows release uses one local owner. Open the workspace menu to lock it. Under Settings → Backup & restore, create a backup and verify it before moving machines. Keep your recovery code separate from backups.'],
